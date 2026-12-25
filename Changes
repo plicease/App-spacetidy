@@ -1,6 +1,7 @@
 Revision history for {{$dist->name}}
 
 {{$NEXT}}
+  - Release is now automated with a GitHub Actions workflow
 
 0.04      2022-08-27 06:21:23 -0600
   - Tidy mardown files with .md
